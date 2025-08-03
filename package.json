@@ -1,0 +1,21 @@
+{
+  "name": "free-piano-cdn",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "update:urls": "bun ./scripts/update-urls.ts",
+    "update:pages": "bun ./scripts/update-pages.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1",
+  "devDependencies": {
+    "@types/node": "^24.1.0"
+  },
+  "dependencies": {
+    "typescript": "^5.9.2"
+  }
+}
